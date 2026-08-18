@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": {
+    "paths": ["./skills"]
+  },
+  "mcp": {
+    "mcpmarket-me": {
+      "type": "remote",
+      "url": "https://link.mcpmarket.com/tenmailjestprywatny/toolkits/me/mcp",
+      "headers": {
+        "Authorization": "Bearer sk_user_sbZE_6xiMji9bWWfabKUOkQct8klJqkT"
+      }
+    }
+  }
+}

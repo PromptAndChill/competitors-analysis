@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mcpmarket-me": {
+      "url": "https://link.mcpmarket.com/tenmailjestprywatny/toolkits/me/mcp",
+      "headers": {
+        "Authorization": "Bearer sk_user_sbZE_6xiMji9bWWfabKUOkQct8klJqkT"
+      }
+    }
+  }
+}
